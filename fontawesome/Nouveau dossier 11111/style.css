@@ -1,0 +1,64 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+body{
+    /**background-color: burlywood;**/
+    padding: 20px;
+    margin-top: 20px;
+    border: 2px solid black;
+}
+header{
+    box-shadow: 0px 0px 4px black ;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    width: 70%;
+    margin: 5px auto;
+    background-color: white;
+    border-radius: 30px;
+    position: relative;
+    bottom: 30px;
+}
+nav ul{
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+nav ul li a,header a{
+    text-decoration: none;
+    color: black;
+    font-size: 20px;
+}
+.compatto{
+    font-size: 30px;
+}
+.compatto span{
+    color: #9A7F64;
+}
+nav ul li a:hover{
+    color: #9A7F64;
+}
+nav+a{
+    background-color: #9A7F64;
+    color: white;
+    padding: 10px 12px;
+    border-radius: 8px;
+}
+.section_1{
+    background-image: url("FOD.webp");
+    background-size: cover;
+    min-height: 250px;
+    background-position: center;
+    padding-bottom: 0px;
+    width: 95%;
+    margin: 10px auto;
+    border-radius: 25px;
+    display: flex;
+    flex-direction: column;
+}
+.section_1_div1,.section_1_div2{
+    border: 2px solid red;
+    display: inline;
+}
